@@ -1,17 +1,18 @@
 ---
 name: simplify
 description: >-
-  Review recently changed code for reuse, quality, and efficiency, then apply
-  cleanup fixes. Use after implementing a feature or bug fix, before opening a
-  pull request, or when the user asks to simplify, clean up, or polish code.
-  Supports optional focus areas (e.g. performance, error handling).
+  Claude Code /simplify port: review recently changed code for reuse, quality,
+  and efficiency, then apply cleanup fixes. Use after implementing a feature or
+  bug fix, before opening a pull request, or when the user asks to simplify,
+  clean up, or polish code. Supports optional focus areas (e.g. performance,
+  error handling).
 metadata:
-  short-description: Post-implementation code cleanup
+  short-description: Claude Code /simplify cleanup skill
 ---
 
 # Simplify: Code Review and Cleanup
 
-Review all changed files for **reuse**, **quality**, and **efficiency**. Fix any issues found.
+Port of **Claude Code `/simplify`**. Review all changed files for **reuse**, **quality**, and **efficiency**. Fix any issues found.
 
 This skill performs cleanup only — it does not hunt for correctness bugs. Use a separate code-review skill for logic and security issues.
 

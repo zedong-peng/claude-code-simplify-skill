@@ -1,6 +1,8 @@
-# simplify-skill
+# claude-code-simplify-skill
 
-Post-implementation code cleanup for AI coding agents — a portable port of Claude Code's `/simplify` command.
+Portable **Claude Code `/simplify`** skill for Cursor, Codex, and other AI coding agents.
+
+Post-implementation code cleanup — a community port of the bundled `/simplify` command from [Anthropic Claude Code](https://code.claude.com/docs/en/commands).
 
 Review recently changed files for **code reuse**, **quality**, and **efficiency**, then apply fixes automatically. Designed for the [Agent Skills](https://agentskills.io) format and works with Cursor, Codex, Claude Code, and other agents that load `SKILL.md` workflows.
 
@@ -35,15 +37,15 @@ The skill lives in [`simplify/`](simplify/). Copy or symlink it into your agent'
 **Personal** (all projects):
 
 ```bash
-git clone https://github.com/zedong-peng/simplify-skill.git /tmp/simplify-skill
-cp -R /tmp/simplify-skill/simplify ~/.cursor/skills/simplify
+git clone https://github.com/zedong-peng/claude-code-simplify-skill.git /tmp/claude-code-simplify-skill
+cp -R /tmp/claude-code-simplify-skill/simplify ~/.cursor/skills/simplify
 ```
 
 **Project** (shared with team):
 
 ```bash
 mkdir -p .cursor/skills
-cp -R /path/to/simplify-skill/simplify .cursor/skills/simplify
+cp -R /path/to/claude-code-simplify-skill/simplify .cursor/skills/simplify
 ```
 
 Restart Cursor or start a new agent session.
@@ -53,15 +55,15 @@ Restart Cursor or start a new agent session.
 **Personal**:
 
 ```bash
-git clone https://github.com/zedong-peng/simplify-skill.git /tmp/simplify-skill
-cp -R /tmp/simplify-skill/simplify ~/.codex/skills/simplify
+git clone https://github.com/zedong-peng/claude-code-simplify-skill.git /tmp/claude-code-simplify-skill
+cp -R /tmp/claude-code-simplify-skill/simplify ~/.codex/skills/simplify
 ```
 
 Or with the Codex skill installer (if available):
 
 ```bash
 scripts/install-skill-from-github.py \
-  --repo zedong-peng/simplify-skill \
+  --repo zedong-peng/claude-code-simplify-skill \
   --path simplify
 ```
 
@@ -75,7 +77,7 @@ Claude Code already ships `/simplify` as a built-in command. To use this customi
 
 ```bash
 mkdir -p .claude/skills
-cp -R /path/to/simplify-skill/simplify .claude/skills/simplify
+cp -R /path/to/claude-code-simplify-skill/simplify .claude/skills/simplify
 ```
 
 Then ask Claude to use the `simplify` skill, or add a slash command alias in your config if you prefer.
