@@ -2,7 +2,14 @@
 
 ## Origin
 
-This skill adapts the bundled `/simplify` command from [Anthropic Claude Code](https://code.claude.com/docs/en/commands). The upstream implementation lives in Claude Code's binary as a bundled skill; the workflow was reconstructed from public documentation and the [claude-code-source-code](https://github.com/anthropics/claude-code) mirror.
+This skill adapts the bundled `/simplify` command from [Anthropic Claude Code](https://code.claude.com/docs/en/commands).
+
+The upstream implementation ships inside Claude Code's binary as a bundled skill. This port was created from the **leaked Claude Code source code** mirror:
+
+- Repository: [`sanbuphy/claude-code-source-code`](https://github.com/sanbuphy/claude-code-source-code)
+- Source file: `src/skills/bundled/simplify.ts`
+
+The `SIMPLIFY_PROMPT` constant in that file was extracted and adapted into Agent Skills format with per-lens prompt files.
 
 This repository is a **community port** for Cursor, Codex, Claude Code custom skills, and other agents that support the Agent Skills format.
 

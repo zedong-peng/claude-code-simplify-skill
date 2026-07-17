@@ -10,7 +10,7 @@ Portable **Claude Code `/simplify`** skill for Cursor, Codex, and other AI codin
 
 Post-implementation code cleanup — a community port of the bundled `/simplify` command from [Anthropic Claude Code](https://code.claude.com/docs/en/commands).
 
-Review recently changed files for **code reuse**, **quality**, and **efficiency**, then apply fixes automatically. Designed for the [Agent Skills](https://agentskills.io) format and works with Cursor, Codex, Claude Code, and other agents that load `SKILL.md` workflows.
+The workflow and checklists were extracted from the **leaked Claude Code source code** ([`sanbuphy/claude-code-source-code`](https://github.com/sanbuphy/claude-code-source-code), `src/skills/bundled/simplify.ts`), then adapted for the [Agent Skills](https://agentskills.io) format.
 
 ### What it does
 
@@ -142,7 +142,7 @@ All three lenses still run, but analysis is weighted toward your concern.
 
 ### Attribution
 
-Adapted from the bundled `/simplify` skill in [Anthropic Claude Code](https://code.claude.com/docs/en/commands). See [LICENSE](LICENSE) and [simplify/reference.md](simplify/reference.md).
+Adapted from the bundled `/simplify` skill in [Anthropic Claude Code](https://code.claude.com/docs/en/commands). The prompt content comes from the **leaked Claude Code source** at [`sanbuphy/claude-code-source-code`](https://github.com/sanbuphy/claude-code-source-code) (`src/skills/bundled/simplify.ts`). See [LICENSE](LICENSE) and [simplify/reference.md](simplify/reference.md).
 
 This is an independent community port — not affiliated with or endorsed by Anthropic.
 
@@ -156,7 +156,7 @@ MIT — see [LICENSE](LICENSE).
 
 实现后的代码清理 — 将 [Anthropic Claude Code](https://code.claude.com/docs/en/commands) 内置的 `/simplify` 命令移植为通用 Agent Skill。
 
-针对最近改动的文件，从 **代码复用**、**代码质量**、**运行效率** 三个维度审查并自动修复问题。遵循 [Agent Skills](https://agentskills.io) 格式，适用于 Cursor、Codex、Claude Code 及其他支持 `SKILL.md` 的 coding agent。
+Workflow 与检查项提取自 **Claude Code 泄露源码**（[`sanbuphy/claude-code-source-code`](https://github.com/sanbuphy/claude-code-source-code)，`src/skills/bundled/simplify.ts`），并适配为 [Agent Skills](https://agentskills.io) 格式，适用于 Cursor、Codex、Claude Code 及其他支持 `SKILL.md` 的 coding agent。
 
 ### 功能说明
 
@@ -288,7 +288,7 @@ simplify focus on error handling
 
 ### 来源说明
 
-本仓库改编自 [Anthropic Claude Code](https://code.claude.com/docs/en/commands) 内置的 `/simplify` skill。详见 [LICENSE](LICENSE) 与 [simplify/reference.md](simplify/reference.md)。
+本仓库改编自 [Anthropic Claude Code](https://code.claude.com/docs/en/commands) 内置的 `/simplify` skill。Prompt 内容来自 **Claude Code 泄露源码** [`sanbuphy/claude-code-source-code`](https://github.com/sanbuphy/claude-code-source-code)（`src/skills/bundled/simplify.ts`）。详见 [LICENSE](LICENSE) 与 [simplify/reference.md](simplify/reference.md)。
 
 这是独立的社区移植版本，与 Anthropic 无关联，亦未获其背书。
 

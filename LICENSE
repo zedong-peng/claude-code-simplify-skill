@@ -23,6 +23,7 @@ SOFTWARE.
 ---
 
 Attribution: The review workflow and checklists in this repository are adapted
-from the bundled `/simplify` skill in Anthropic Claude Code
-(https://github.com/anthropics/claude-code). This is an independent,
-community-maintained port for use with other coding agents.
+from the bundled `/simplify` skill in Anthropic Claude Code. The prompt
+content was extracted from the leaked source mirror at
+https://github.com/sanbuphy/claude-code-source-code (src/skills/bundled/simplify.ts).
+This is an independent, community-maintained port for use with other coding agents.
